@@ -4,7 +4,7 @@
    ========================================= */
 
 const ziel = 6500;
-const gesammelt = 6520;
+const gesammelt = 6620;
 
 // Beträge im Schweizer Format darstellen
 function chf(value) {
